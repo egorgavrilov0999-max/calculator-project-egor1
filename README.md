@@ -1,1 +1,1 @@
-# calculator-project-egor1
+# проект калькулятор егор 
